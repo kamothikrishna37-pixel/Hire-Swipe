@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "\.(sql|md)$|^(config|router)\.php$">
+Require all denied
+</FilesMatch>
